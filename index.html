@@ -5,124 +5,158 @@
   <title>Quarterly Earnings Report</title>
   <meta name="description" content="Quarterly Earnings Report Presentation">
   <meta name="author" content="Technical Consultant (22f3001135@ds.study.iitm.ac.in)">
+  
+  <!-- Core Reveal.js styles -->
   <link rel="stylesheet" href="dist/reveal.css">
   <link rel="stylesheet" href="dist/theme/black.css" id="theme">
-  <!-- Syntax highlight CSS -->
+  
+  <!-- Syntax highlight theme -->
   <link rel="stylesheet" href="plugin/highlight/monokai.css">
+  
+  <style>
+    /* Custom styling for better visuals */
+    h1, h2, h3 {
+      color: #FFD700; /* gold text for emphasis */
+    }
+    .reveal pre code {
+      font-size: 1em;
+      line-height: 1.4em;
+    }
+  </style>
 </head>
 <body>
   <div class="reveal">
     <div class="slides">
 
-      <!-- Slide 1: Title (Markdown) -->
+      <!-- Slide 1: Title & Agenda in Markdown -->
       <section data-markdown data-separator="^---$" data-separator-vertical="^\*\*\*$">
         <script type="text/template">
           # Quarterly Earnings Report
           **Presented by:**  
           Technical Consultant  
           _22f3001135@ds.study.iitm.ac.in_
+
           ---
+
           ## Agenda
           - Highlights
           - Financial Metrics
           - Q&A
         </script>
         <aside class="notes">
-          Welcome everyone, introduce yourself and the agenda for this session.
+          Welcome everyone, introduce yourself and walk through today’s agenda.
         </aside>
       </section>
 
-      <!-- Slide 2: Animated Fragments -->
+      <!-- Slide 2: Highlights with fragments -->
       <section>
-        <h2>Financial Highlights</h2>
+        <h2>Key Financial Highlights</h2>
         <ul>
-          <li class="fragment fade-in">Revenue Growth: <strong>12%</strong></li>
-          <li class="fragment fade-in">Net Income: <strong>$80M</strong></li>
-          <li class="fragment fade-in">EPS: <strong>$2.35</strong></li>
+          <li class="fragment fade-in">Revenue Growth: <strong>+12%</strong></li>
+          <li class="fragment slide-in-right">Net Income: <strong>$80M</strong></li>
+          <li class="fragment zoom-in">EPS: <strong>$2.35</strong></li>
         </ul>
         <aside class="notes">
-          Discuss each highlight, focus on positive trends.
+          Present each metric with emphasis. Pause between fragments.
         </aside>
       </section>
 
+      <!-- Slide 3: Highlights + Code + Formula (interactive build-up) -->
       <section>
-  <h2>Financial Highlights</h2>
+        <h2>Behind the Numbers</h2>
 
-  <!-- Bullet points with different fragment animations -->
-  <ul>
-    <li class="fragment fade-in">Revenue Growth: <strong>12%</strong></li>
-    <li class="fragment slide-in-right">Net Income: <strong>$80M</strong></li>
-    <li class="fragment zoom-in">EPS: <strong>$2.35</strong></li>
-  </ul>
+        <!-- Bullet points with staged fragments -->
+        <ul>
+          <li class="fragment fade-in">Automated financial analysis pipeline</li>
+          <li class="fragment fade-in">Python-driven data insights</li>
+          <li class="fragment fade-in">Key ratios for decision making</li>
+        </ul>
 
-  <!-- Animated code block (appears after bullet points) -->
-  <pre class="fragment fade-in" style="background:#222; color:#fff; padding:1em;">
-<code class="language-python">
+        <!-- Code block (fragment appears later) -->
+        <pre class="fragment fade-up"><code class="language-python">
 import pandas as pd
-df = pd.read_csv('earnings.csv')
-print(df.describe())
-</code>
-  </pre>
-
-  <!-- Math formula with a build-up fragment -->
-  <p class="fragment grow">
-    \[
-      ROE = \frac{\text{Net Income}}{\text{Shareholder's Equity}}
-    \]
-  </p>
-
-  <aside class="notes">
-    Present each highlight distinctly, then show the code used for analysis and explain the ROE formula with animation emphasis.
-  </aside>
-</section>
-
-
-      <!-- Slide 3: Code Sample (Syntax Highlighting) -->
-      <section>
-        <h2>Data Analysis Code</h2>
-        <pre><code class="language-python">
-import pandas as pd
-df = pd.read_csv('earnings.csv')
-print(df.describe())
+df = pd.read_csv("earnings.csv")
+summary = df.describe()
+print(summary)
         </code></pre>
-        <aside class="notes">
-          Mention how Python is used for financial data processing.
-        </aside>
-      </section>
 
-      <!-- Slide 4: Mathematical Formula -->
-      <section>
-        <h2>Return on Equity (ROE)</h2>
-        <p>
+        <!-- Formula (appears last with emphasis) -->
+        <p class="fragment grow">
           \[
             ROE = \frac{\text{Net Income}}{\text{Shareholder's Equity}}
           \]
         </p>
+
         <aside class="notes">
-          Explain this key profitability metric to stakeholders.
+          Walk stakeholders through the analysis pipeline, show the Python code, then introduce the ROE formula.
         </aside>
       </section>
 
-      <!-- Slide 5: Contact -->
+      <!-- Slide 4: Dedicated Code Example -->
+      <section>
+        <h2>Data Analysis in Action</h2>
+        <pre><code class="language-python">
+import matplotlib.pyplot as plt
+
+plt.plot(df["Quarter"], df["Revenue"], marker="o")
+plt.title("Revenue Trend")
+plt.xlabel("Quarter")
+plt.ylabel("Revenue ($M)")
+plt.show()
+        </code></pre>
+        <aside class="notes">
+          Explain how Python can be used to visualize quarterly revenue trends.
+        </aside>
+      </section>
+
+      <!-- Slide 5: Math Focus -->
+      <section>
+        <h2>Financial Ratio</h2>
+        <p>
+          \[
+            EPS = \frac{\text{Net Income - Dividends}}{\text{Outstanding Shares}}
+          \]
+        </p>
+        <aside class="notes">
+          Highlight EPS as a key performance metric for investors.
+        </aside>
+      </section>
+
+      <!-- Slide 6: Contact -->
       <section>
         <h2>Contact</h2>
         <p>Email: <strong>22f3001135@ds.study.iitm.ac.in</strong></p>
+        <p>GitHub Pages:  
+          <a href="https://rajaiitmds.github.io/quarterly-earnings-report/?v=2">
+            https://rajaiitmds.github.io/quarterly-earnings-report/
+          </a>
+        </p>
         <aside class="notes">
-          Closing remarks, invite questions and provide contact information.
+          Wrap up, thank the audience, and share contact details for follow-ups.
         </aside>
       </section>
 
     </div>
   </div>
 
+  <!-- Reveal.js Core -->
   <script src="dist/reveal.js"></script>
+  <!-- Plugins -->
   <script src="plugin/markdown/markdown.js"></script>
   <script src="plugin/highlight/highlight.js"></script>
   <script src="plugin/math/math.js"></script>
+  
   <script>
     Reveal.initialize({
-      plugins: [ RevealMarkdown, RevealHighlight, RevealMath ]
+      hash: true,
+      slideNumber: true,
+      transition: 'slide', // default/cube/page/concave/zoom/fade
+      plugins: [ RevealMarkdown, RevealHighlight, RevealMath ],
+      math: {
+        mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js'
+      }
     });
   </script>
 </body>
 </html>
+
