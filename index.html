@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Quarterly Earnings Report</title>
+  <meta name="description" content="Quarterly Earnings Report Presentation">
+  <meta name="author" content="Technical Consultant (22f3001135@ds.study.iitm.ac.in)">
+  <link rel="stylesheet" href="dist/reveal.css">
+  <link rel="stylesheet" href="dist/theme/black.css" id="theme">
+  <!-- Syntax highlight CSS -->
+  <link rel="stylesheet" href="plugin/highlight/monokai.css">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Slide 1: Title (Markdown) -->
+      <section data-markdown data-separator="^---$" data-separator-vertical="^\*\*\*$">
+        <script type="text/template">
+          # Quarterly Earnings Report
+          **Presented by:**  
+          Technical Consultant  
+          _22f3001135@ds.study.iitm.ac.in_
+          ---
+          ## Agenda
+          - Highlights
+          - Financial Metrics
+          - Q&A
+        </script>
+        <aside class="notes">
+          Welcome everyone, introduce yourself and the agenda for this session.
+        </aside>
+      </section>
+
+      <!-- Slide 2: Animated Fragments -->
+      <section>
+        <h2>Financial Highlights</h2>
+        <ul>
+          <li class="fragment fade-in">Revenue Growth: <strong>12%</strong></li>
+          <li class="fragment fade-in">Net Income: <strong>$80M</strong></li>
+          <li class="fragment fade-in">EPS: <strong>$2.35</strong></li>
+        </ul>
+        <aside class="notes">
+          Discuss each highlight, focus on positive trends.
+        </aside>
+      </section>
+
+      <!-- Slide 3: Code Sample (Syntax Highlighting) -->
+      <section>
+        <h2>Data Analysis Code</h2>
+        <pre><code class="language-python">
+import pandas as pd
+df = pd.read_csv('earnings.csv')
+print(df.describe())
+        </code></pre>
+        <aside class="notes">
+          Mention how Python is used for financial data processing.
+        </aside>
+      </section>
+
+      <!-- Slide 4: Mathematical Formula -->
+      <section>
+        <h2>Return on Equity (ROE)</h2>
+        <p>
+          \[
+            ROE = \frac{\text{Net Income}}{\text{Shareholder's Equity}}
+          \]
+        </p>
+        <aside class="notes">
+          Explain this key profitability metric to stakeholders.
+        </aside>
+      </section>
+
+      <!-- Slide 5: Contact -->
+      <section>
+        <h2>Contact</h2>
+        <p>Email: <strong>22f3001135@ds.study.iitm.ac.in</strong></p>
+        <aside class="notes">
+          Closing remarks, invite questions and provide contact information.
+        </aside>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="dist/reveal.js"></script>
+  <script src="plugin/markdown/markdown.js"></script>
+  <script src="plugin/highlight/highlight.js"></script>
+  <script src="plugin/math/math.js"></script>
+  <script>
+    Reveal.initialize({
+      plugins: [ RevealMarkdown, RevealHighlight, RevealMath ]
+    });
+  </script>
+</body>
+</html>
